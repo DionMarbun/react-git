@@ -6,7 +6,7 @@ function App() {
   return (
     <div className="birthday-container">
       <h1 className="title">Happy Birthday</h1>
-
+      <h1 className="subtitle">Therecia</h1>
       <div className="photos">
         <div className="polaroid rotate-left">
           <img src="/images/gambar_1.jpg" alt="Foto 1" />
