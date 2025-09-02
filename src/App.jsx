@@ -1,5 +1,6 @@
 import React from "react";
 import "./App.css";
+import CuteCake from "./CuteCake";
 
 function App() {
   return (
@@ -18,14 +19,10 @@ function App() {
         </div>
       </div>
 
-      <p className="message">
-        Semoga hari ini penuh kebahagiaan 🎉<br />
-        dan semua impianmu tercapai ✨
-      </p>
-
-      <button className="wish-button" onClick={() => alert("🎂 Selamat Ulang Tahun! 🎂")}>
-        Klik untuk ucapan 🎁
-      </button>
+      {/* Bagian kue */}
+      <div className="cake-section">
+        <CuteCake />
+      </div>
     </div>
   );
 }
