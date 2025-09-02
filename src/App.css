@@ -94,7 +94,7 @@
   padding: 50px;
 }
 
-/* Responsiveness */
+/* Responsiveness ss*/
 @media (max-width: 768px) {
   .polaroid {
     flex: 1 1 calc(50% - 20px); /* 2 kolom di tablet */
